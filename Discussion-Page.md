@@ -1,3 +1,12 @@
+## 24 March 2022
+1. Discussed Time Estimates of the current release. 
+Time Estimated - 30th March 2022
+2. Discussed Create Post PR. [#81](https://github.com/guptahemant/insta-clone/issues/81) 
+3. Blockers, Implementations of various issues/tasks.
+4. Status and blockers regarding Chat functionality.  
+5. Different ways to add Modal for edit settings functionality.
+
+
 ## 23 March 2022
 1. Infinite Hashtag issue is assigned to Vishal Bandre. [#93](https://github.com/guptahemant/insta-clone/issues/93)
 2. 3-DOT Edit Post Settings is assigned to Karan Pagare. [#92](https://github.com/guptahemant/insta-clone/issues/92)
