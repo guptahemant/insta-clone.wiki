@@ -5,6 +5,7 @@ Time Estimated - 30th March 2022
 3. Blockers, Implementations of various issues/tasks.
 4. Status and blockers regarding Chat functionality.  
 5. Different ways to add Modal for edit settings functionality.
+6. Discussed around CSS of Story Block.
 
 
 ## 23 March 2022
