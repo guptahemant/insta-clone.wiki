@@ -1,4 +1,7 @@
 ## 25 March 2022
+1. Discussed the issues and ideas to how to solve and implement.
+2. Explored some of the new features that we can add to our next milestone.
+3. Discussed hashtag feature.
 
 ## 24 March 2022
 1. Discussed Time Estimates of the current release. 
