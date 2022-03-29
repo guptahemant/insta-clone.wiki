@@ -1,5 +1,14 @@
+## 29 March 2022
+1. Discussed Atul's config export (cex) issue.
+2. Discussed Jatin's JS and how to implement a popup on the user post along with a description.
+
+## 28 March 2022
+1. Discussed the issues of all.
+2. How and when all the issues get completed.
+3. PR's and their review of the issues that are done.
+
 ## 25 March 2022
-1. Discussed the issues and ideas to how to solve and implement.
+1. Discussed the issues and ideas on how to solve and implement them.
 2. Explored some of the new features that we can add to our next milestone.
 3. Discussed hashtag feature.
 
