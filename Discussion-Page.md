@@ -1,3 +1,6 @@
+## 30 March 2022
+1. Site import/export config.
+
 ## 29 March 2022
 1. Discussed Atul's config export (cex) issue.
 2. Discussed Jatin's JS and how to implement a popup on the user post along with a description.
