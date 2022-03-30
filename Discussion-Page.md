@@ -1,5 +1,7 @@
 ## 30 March 2022
-1. Site import/export config.
+1. Discussed site's import/export config and updb.
+2. Discussed Vishal's PR review on Infinite Scroll [#93](https://github.com/guptahemant/insta-clone/issues/93).
+3. 
 
 ## 29 March 2022
 1. Discussed Atul's config export (cex) issue.
