@@ -1,7 +1,7 @@
 ## 1 April 2022
 1. Discussed the UserImagePopUp structure.
 2. Flag Notify module.
-3. 
+3. Responsibility for releasing the next milestone.
 
 ## 31 March 2022
 1. Discussed the PR's.
