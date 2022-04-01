@@ -1,3 +1,14 @@
+## 1 April 2022
+1. Discussed the UserImagePopUp structure.
+2. Flag Notify module.
+3. 
+
+## 31 March 2022
+1. Discussed the PR's.
+2. Discussed everyone's issue.
+3. Remaining / Uncompleted issues are transferred to the next milestone.
+4. Milestone Released (V1.1).
+
 ## 30 March 2022
 1. Discussed site's import/export config and updb.
 2. Discussed Vishal's PR review on Infinite Scroll [#93](https://github.com/guptahemant/insta-clone/issues/93).
