@@ -4,7 +4,6 @@
 3. Issues for the next milestone.
 4. Discussed DeadLine for Instagram.
 5. Search Users.
-6. 
 
 ## 1 April 2022
 1. Discussed the UserImagePopUp structure.
