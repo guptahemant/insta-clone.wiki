@@ -1,6 +1,8 @@
 ## 5 April 2022
 1. Discussed on next milestone issues.
-2. 
+2. Discussed Pr's.
+3. Conflicts regarding work
+4. Sharing Ideas.
 
 ## 4 April 2022
 1. Remaining Issues
