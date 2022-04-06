@@ -1,3 +1,8 @@
+## 6 April 2022
+1. Discussed on User's Upload image button - upload from the camera and upload from computer.
+2. Discussed issue with User's uploaded image Popup styling.
+3. Discussed the new issues and their solutions.
+
 ## 5 April 2022
 1. Discussed on next milestone issues.
 2. Discussed Pr's.
