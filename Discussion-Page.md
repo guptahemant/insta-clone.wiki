@@ -1,5 +1,5 @@
 ## 7 April 2022
-1. Discussed the problem of issue #99.
+1. Discussed the problem of issue #99
 2. Discussion regarding the next milestone issues.
 3. Discussion on who will work on which issue and how to execute it.
  
