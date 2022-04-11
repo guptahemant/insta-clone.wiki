@@ -1,6 +1,6 @@
 ## 11 April 2022
-1.Discussed and merged the branch V1.2.0 to Main.
-2.Merged Previous release branch on Main branch.
+1. Discussed and merged the branch V1.2.0 to Main.
+2. Merged Previous release branch on Main branch.
 
 ## 7 April 2022
 1. Discussed the problem of issue we have with user upload images. (https://github.com/guptahemant/insta-clone/pull/112) 
