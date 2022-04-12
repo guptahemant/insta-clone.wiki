@@ -1,3 +1,10 @@
+## 12 April 2022
+1. Discussed about story functionality 
+2. checked the change password feature how it works 
+3. Discussed around suggested user page issue
+3. Discussed the solutions to the current issues.
+
+
 ## 11 April 2022
 1. Discussed and merged the branch V1.2.0 to Main.
 2. Merged Previous release branch on Main branch.
