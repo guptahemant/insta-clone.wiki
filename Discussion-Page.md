@@ -3,6 +3,7 @@
 2. solved button highlight issue 
 3. sloved coding standard issue 
 4. merged the webcam PR 
+5. Discussed about the search API autocomplete  
 
 ## 12 April 2022
 1. Discussed about story functionality 
