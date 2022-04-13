@@ -1,3 +1,9 @@
+## 13 April 2022
+1. Discussed about issue with drupal behaviour (user profile not clickable) 
+2. solved button highlight issue 
+3. sloved coding standard issue 
+4. merged the webcam PR 
+
 ## 12 April 2022
 1. Discussed about story functionality 
 2. checked the change password feature how it works 
