@@ -1,7 +1,7 @@
 ## 13 April 2022
-1. Discussed about issue with drupal behaviour (user profile not clickable) 
-2. solved button highlight issue 
-3. sloved coding standard issue 
+1. Discussed issue with drupal behavior (user profile not clickable) 
+2. Solved button highlight issue 
+3. Solved coding standard issue 
 4. merged the webcam PR 
 5. Discussed about the search API autocomplete  
 
