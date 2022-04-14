@@ -1,24 +1,25 @@
 ## 14 April 2022
 1. Added new milestones(v1.5 and v1.6).
 2. Added new issues to the respected milestones and assigned them to the respected intern.
-3. 
+3. Discussed and Planned the issues of v1.5 and v1.6.
+4. Created New Issues for Story, Message/Chat, and Notification for respected milestones.
 
 ## 13 April 2022
 1. Discussed issue with drupal behavior (user profile not clickable) 
 2. Solved button highlight issue 
 3. Solved coding standard issue 
-4. merged the webcam PR 
+4. Merged the webcam PR 
 5. Discussed the search API autocomplete  
 
 ## 12 April 2022
-1. Discussed about story functionality 
+1. Discussed story functionality 
 2. checked the change password feature how it works 
 3. Discussed around suggested user page issue
 4. Discussed Pr's.
 
 ## 11 April 2022
-1. Discussed and merged the branch V1.2.0 to Main.
-2. Merged Previous release branch on Main branch.
+1. Discussed and merged branch V1.2.0 to Main.
+2. Merged the Previous release branch on the Main branch.
 3. Discussed the solutions to the current issues.
 
 ## 7 April 2022
