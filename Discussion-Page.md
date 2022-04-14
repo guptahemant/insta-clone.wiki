@@ -1,9 +1,14 @@
+## 14 April 2022
+1. Added new milestones(v1.5 and v1.6).
+2. Added new issues to the respected milestones and assigned them to the respected intern.
+3. 
+
 ## 13 April 2022
 1. Discussed issue with drupal behavior (user profile not clickable) 
 2. Solved button highlight issue 
 3. Solved coding standard issue 
 4. merged the webcam PR 
-5. Discussed about the search API autocomplete  
+5. Discussed the search API autocomplete  
 
 ## 12 April 2022
 1. Discussed about story functionality 
