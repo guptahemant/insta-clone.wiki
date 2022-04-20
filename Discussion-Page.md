@@ -1,3 +1,8 @@
+## 20 April 2022
+1. Discussed the individual tasks.
+2. Discussed everyone's issues.
+3. Discussed solutions on how we can solve the issues and reach the solution. 
+
 ## 14 April 2022
 1. Added new milestones(v1.5 and v1.6).
 2. Added new issues to the respected milestones and assigned them to the respected intern.
